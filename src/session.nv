@@ -457,7 +457,7 @@ fn Session mut @dispatch_query(msg ServerMessage, mut events []PgEvent) -> Resul
             } else if @phase != QuerySimple {
                 return Err(@proto("CommandComplete outside a query"))
             }
-            events.push(Complete { tag: command_tag_of(msg) })
+            events.push(PgEvent.Complete { tag: command_tag_of(msg) })
             Ok(())
         }
         EmptyQueryResponse => {
