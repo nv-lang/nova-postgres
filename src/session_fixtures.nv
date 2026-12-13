@@ -28,7 +28,7 @@ fn cat4(a []u8, b []u8, c []u8, d []u8) -> []u8 =>
     cat(cat(a, b), cat(c, d))
 
 fn cstr(s str) -> []u8 {
-    mut o = s.bytes()
+    mut o = s.bytes().clone()
     o.push(0)
     o
 }
