@@ -16,7 +16,7 @@
 
 [package]
 name = "postgres"
-version = "0.1.0"
+version = "0.1.1"
 description = "PostgreSQL wire protocol (framing, SCRAM-SHA-256, MD5) as pure Nova functions — sans-I/O core and a plaintext network adapter; TLS is composed by the consumer"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/nv-lang/nova-postgres"
